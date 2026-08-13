@@ -74,7 +74,7 @@ export default function Hero() {
             <div className="absolute inset-0 rounded-full bg-blue-600 blur-3xl opacity-30 animate-pulse"></div>
 
             <Image
-              src="/profile.jpg"
+              src="/profile.jpeg"
               alt="Usha Rani B M"
               width={420}
               height={420}
