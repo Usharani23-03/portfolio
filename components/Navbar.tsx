@@ -20,7 +20,7 @@ export default function Navbar() {
           <li><a href="#contact" className="hover:text-blue-400">Contact</a></li>
         </ul>
 
-        {/* Resume Button */}
+        {/*
         <a
           href="/resume.pdf"
           download
@@ -28,7 +28,7 @@ export default function Navbar() {
         >
           <Download size={18} />
           Resume
-        </a>
+        </a>*/}
 
       </div>
     </nav>

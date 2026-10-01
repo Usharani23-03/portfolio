@@ -50,14 +50,14 @@ export default function Hero() {
               Hire Me
             </a>
 
-            <a
+            {/*<a
               href="/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-xl border border-white px-8 py-4 font-semibold hover:bg-white hover:text-black transition-all duration-300"
             >
               Download Resume
-            </a>
+            </a>*/}
           </motion.div>
         </motion.div>
 
